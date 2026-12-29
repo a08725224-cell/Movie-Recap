@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  powered by Salai Htang Bue
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d18">
+
+<title>Movie Recap AI</title>
+
+<!-- CSS CONNECTION -->
+<link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- HEADER -->
+<header class="topbar">
+<div class="logo">🎬</div>
+<div>
+<h1>Movie Recap AI</h1>
+<p>Professional AI Video Studio</p>
+</div>
+<span class="status">AI STUDIO</span>
+</header>
+
+<main>
+
+<!-- WELCOME -->
+<section class="panel welcome">
+<h2>AI Movie Recap</h2>
+<p>ရုပ်ရှင်တစ်ကားကို မြန်မာ Recap Video အဖြစ် အလိုအလျောက်ပြောင်းလဲလိုက်ပါ။</p>
+</section>
+
+<!-- VIDEO UPLOAD -->
+<section class="panel">
+<h2>📁 Upload Your Movie</h2>
+
+<label for="videoFile" class="upload-box">
+<span class="upload-icon">☁️</span>
+<strong>Choose Your Video</strong>
+<small>MP4 / MOV / MKV</small>
+</label>
+
+<input type="file" id="videoFile" accept="video/*">
+
+<p id="fileName">No video selected</p>
+</section>
+
+<!-- VIDEO PREVIEW -->
+<section class="panel">
+<h2>🎥 Video Preview</h2>
+
+<video id="videoPreview" controls playsinline></video>
+
+<div class="video-info">
+<span id="videoDuration">Duration: 00:00</span>
+<span id="videoSize">Size: 0 MB</span>
+</div>
+</section>
+
+<!-- RECAP LENGTH -->
+<section class="panel">
+<h2>⏱️ Recap Length</h2>
+
+<label>Choose Duration</label>
+<select id="recapLength">
+<option value="3">3 Minutes</option>
+<option value="5">5 Minutes</option>
+<option value="8">8 Minutes</option>
+<option value="10" selected>10 Minutes</option>
+<option value="15">15 Minutes</option>
+<option value="20">20 Minutes</option>
+</select>
+</section>
+
+<!-- VOICE -->
+<section class="panel">
+<h2>🎙️ AI Voice Selection</h2>
+
+<label>Voice Gender</label>
+<select id="voice">
+<option value="male">Male - အမျိုးသား</option>
+<option value="female">Female - အမျိုးသမီး</option>
+</select>
+
+<label>Voice Speed</label>
+<select id="voiceSpeed">
+<option value="0.8">0.8x Slow</option>
+<option value="1" selected>1.0x Normal</option>
+<option value="1.2">1.2x Fast</option>
+<option value="1.5">1.5x Very Fast</option>
+</select>
+</section>
+
+<!-- LANGUAGE -->
+<section class="panel">
+<h2>🌐 AI Translation</h2>
+
+<label>Original Language</label>
+<select id="sourceLanguage">
+<option value="auto">Auto Detect</option>
+<option value="en">English</option>
+<option value="zh">Chinese</option>
+<option value="ko">Korean</option>
+<option value="ja">Japanese</option>
+</select>
+
+<label>Translation Language</label>
+<select id="language">
+<option value="my">Myanmar (မြန်မာ)</option>
+<option value="en">English</option>
+</select>
+</section>
+
+<!-- EXPORT SETTINGS -->
+<section class="panel">
+<h2>🎞️ Video Export Settings</h2>
+
+<label>FPS</label>
+<select id="fps">
+<option value="24">24 FPS</option>
+<option value="30" selected>30 FPS</option>
+<option value="60">60 FPS</option>
+</select>
+
+<label>Resolution</label>
+<select id="resolution">
+<option value="720">720p</option>
+<option value="1080" selected>1080p</option>
+<option value="1440">1440p</option>
+<option value="2160">4K</option>
+</select>
+
+<label>Video Ratio</label>
+<select id="ratio">
+<option value="16:9">16:9 YouTube</option>
+<option value="9:16">9:16 TikTok / Shorts</option>
+<option value="1:1">1:1 Square</option>
+</select>
+
+<label>Platform</label>
+<select id="platform">
+<option value="youtube">YouTube</option>
+<option value="facebook">Facebook</option>
+<option value="tiktok">TikTok</option>
+</select>
+</section>
+
+<!-- AI GENERATE -->
+<section class="panel">
+<h2>🚀 Generate Recap</h2>
+
+<p>Upload your movie and configure your AI settings.</p>
+
+<button id="generateBtn">
+✨ GENERATE AI RECAP
+</button>
+
+<p id="message">Waiting for video...</p>
+</section>
+
+</main>
+
+<footer>
+Movie Recap AI © 2026
+<p>Powered by Artificial Intelligence</p>
+</footer>
+
+</div>
+
+<!-- JAVASCRIPT CONNECTION -->
+<script src="./script.js"></script>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
